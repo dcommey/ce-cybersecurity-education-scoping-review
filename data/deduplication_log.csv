@@ -1,0 +1,8 @@
+deduplication_id,record_id_kept,record_id_removed,match_basis,decision_date,reviewer,notes
+dup-001,toe-ricci-2024,toe-ricci-2024-oa,exact_normalized_title,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-002,giannakas-2023,google-scholar-rank-1,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-003,konstantinou-2020,google-scholar-rank-4,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-004,wos-001447128100077,wos-001447128100077-wos-b-query-copy,wos_ut_cross_query,2026-07-16,Reviewer 1 machine-assisted,Same WoS UT retrieved by final WoS-A and WoS-B; counted once after cross-query deduplication.
+dup-005,lukowiak-2014,wos-000359569100002,doi,2026-07-16,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-006,wos-000839177100031,wos-000839177100031-wos-b-query-copy,wos_ut_cross_query,2026-07-16,Reviewer 1 machine-assisted,Same WoS UT retrieved by final WoS-A and WoS-B; counted once after cross-query deduplication.
+dup-007,konstantinou-2020,wos-000594627600008,doi,2026-07-16,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.

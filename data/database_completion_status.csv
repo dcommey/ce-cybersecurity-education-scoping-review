@@ -1,0 +1,17 @@
+platform,query_set,search_executed,displayed_count,complete_export_retained,imported_to_canonical,status,limitation
+Web of Science,A,yes,20,yes,yes,complete,
+Web of Science,B,yes,35,yes,yes,complete,
+ERIC,A,yes,3,no,no,formally_closed_count_only,Complete result export was not retained; count must not be treated as imported records
+ERIC,B,yes,1,no,no,formally_closed_count_only,Complete result export was not retained; the sole visible record is already represented in the canonical corpus
+Compendex,A,yes,29,no,no,formally_closed_count_only,Engineering Village result export was not retained
+Compendex,B,yes,35,no,no,formally_closed_count_only,Engineering Village result export was not retained
+IEEE Xplore,A,yes,9,no,no,formally_closed_count_only,Final-query result export was not retained
+IEEE Xplore,B,yes,8,no,no,formally_closed_count_only,Final-query result export was not retained
+ACM Digital Library,A,yes,322,no,no,formally_closed_unexportable,ACM Basic Edition allowed full-text search and record access but not complete bulk export
+ACM Digital Library,B,yes,159,no,no,formally_closed_unexportable,ACM Basic Edition allowed full-text search and record access but not complete bulk export
+ScienceDirect,A,yes,0,not_applicable,not_applicable,complete_zero_result,No records were displayed
+ScienceDirect,B1,yes,1,no,no,formally_closed_count_only,Final subsearch export was not retained
+ScienceDirect,B2,yes,3,no,no,formally_closed_count_only,Final subsearch export was not retained and one record visibly overlaps B1
+ScienceDirect,B3,yes,0,not_applicable,not_applicable,complete_zero_result,No records were displayed
+ScienceDirect,B4,yes,0,not_applicable,not_applicable,complete_zero_result,No records were displayed
+Scopus,A-B,no,,no,no,formally_unavailable,Texas A&M sign-in returned Scopus Preview without document search; no query or count is claimed

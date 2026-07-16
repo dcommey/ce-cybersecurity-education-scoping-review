@@ -1,0 +1,150 @@
+id,title,effective_title_abstract_decision,retrieval_uncertainty_resolved,exclusion_reason
+framework-csec2017,Cybersecurity Curricula 2017: Curriculum Guidelines for Post-Secondary Degree Programs in Cybersecurity,framework_background,yes,framework_background
+framework-cc2020,Computing Curricula 2020: Paradigms for Global Computing Education,framework_background,yes,framework_background
+framework-nice-sp800-181r1,"Workforce Framework for Cybersecurity (NICE Framework), NIST SP 800-181 Revision 1",framework_background,yes,framework_background
+framework-abet-eac-2025-2026,"Criteria for Accrediting Engineering Programs, 2025-2026",framework_background,yes,framework_background
+asee-20237,Curriculum Development for Embedded Systems Security,include_for_full_text,yes,
+asee-34719,Hands-on Cybersecurity Curriculum Using a Modular Training Kit,include_for_full_text,yes,
+asee-40360,Emerging Innovations and Global Challenges on Curriculum Design: Case Study of Teaching Security in Embedded System Design,include_for_full_text,yes,
+asee-29171,Cyber-Physical Systems Security Introductory Course for STEM Students,include_for_full_text,yes,
+toe-workman-2022,A Study of Cybersecurity Education Using a Present-Test-Practice-Assess Model,exclude,yes,no_ce_or_hardware_oriented_relevance
+toe-ricci-2024,Understanding Cybersecurity Education Gaps in Europe,exclude,yes,no_ce_or_hardware_oriented_relevance
+toe-wei-kocsis-2024,Cybersecurity Education in the Age of Artificial Intelligence: A Novel Proactive and Collaborative Learning Paradigm,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-56872,Introducing an Interactive Hands-On Educational Module for an Embedded Systems Course Focused on Embedded Security,include_for_full_text,yes,
+asee-33347,Teaching Embedded Systems in the Context of Internet of Things (IoT),include_for_full_text,yes,
+asee-43067,Building a Statewide Experiential Learning Portfolio in Cybersecurity,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-38418,A Capstone Project: Designing an IoT Threat Modeling to Prevent Cyber-attacks,include_for_full_text,yes,
+asee-43208,Early Integrating of Industry Certification Domains and Objectives into a Modern Cybersecurity Degree Curriculum,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-41761,Integrating Artificial Intelligence into Cybersecurity Curriculum: New Perspectives,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-47587,Importance of Cyber-Physical Security Training in Electrical Engineering Education,include_for_full_text,yes,
+asee-25407,Integrating Security Education into a CS Curriculum - Practices and Experience,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-44487,The State of the Practice Integrating Security in ABET Accredited Software Engineering Programs,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-40714,Quantifying Compliance of Computer Engineering Curricula with IEEE and ACM Guidelines,background_other,yes,not_primary_teaching_study
+asee-34232,Building a Cybersecurity Engineering Program? Begin by Cloning Your Computer Engineering Program,background_other,yes,not_primary_teaching_study
+asee-29688,A Hardware Security Curriculum and its Use for Evaluation of Student Understanding of ECE Concepts,include_for_full_text,yes,
+aee-yang-2021,Hands-on Learning of Hardware and Systems Security,include_for_full_text,yes,
+arxiv-walendy-2024,An Evidence-Based Curriculum Initiative for Hardware Reverse Engineering Education,background_review,yes,not_primary_teaching_study
+arxiv-teaching-hre-2019,Teaching Hardware Reverse Engineering: Educational Guidelines and Practical Insights,include_for_full_text,yes,
+arxiv-hardware-security-tutorial-2022,High-Level Approaches to Hardware Security: A Tutorial,background_other,yes,not_primary_teaching_study
+mdpi-ai-cyber-curriculum-review-2025,Integrating Artificial Intelligence into the Cybersecurity Curriculum in Higher Education: A Systematic Literature Review,background_review,yes,not_primary_teaching_study
+mdpi-cyber-training-techniques-2023,"Exploring Cybersecurity Education and Training Techniques: A Comprehensive Review of Traditional, Virtual Reality, and Augmented Reality Approaches",background_review,yes,not_primary_teaching_study
+asee-58005,Revolutionizing Cybersecurity Education in Undergraduate Curriculum by Leveraging Retrieval-Augmented Generation with Large Language Models,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-28098,Cybersecurity Education: RunLabs Rapidly Create Virtualized Labs Based on a Simple Configuration File,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-32591,Design and Development of a Modular K-12 Cybersecurity Curriculum,exclude,yes,not_postsecondary
+asee-45607,Designing Effective Cybersecurity Curriculum: Bridging Disciplines for Next Generation Workforce,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-47243,Empowering Community-Driven Cybersecurity Education: A Framework for the Cybersecurity Ambassador Program,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-57279,The Weaving of Machine Learning and Artificial Intelligence into the Fabric of Cybersecurity Curriculum: From Degree Plan to Capstone Projects,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-25981,Survey of Cybersecurity Education through Gamification,background_review,yes,not_primary_teaching_study
+asee-56870,International Cybersecurity Exercise: A Model for Collaborative Cyber Defense Education,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-43435,Evaluating the Impact of a Multimodal Cybersecurity Education Approach on High School Student Cybersecurity Learning,exclude,yes,not_postsecondary
+asee-46470,A Novel Scavenger Hunt Activity for Increasing Student Engagement in Cryptography Coursework,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-43512,Examining the Impact of Early Cybersecurity Education in the Selection of Cybersecurity as a Career among High School Senior and University Freshmen Students,exclude,yes,not_postsecondary
+asee-37048,Engaging Underrepresented Students in Cybersecurity using Capture-the-Flag(CTF) Competitions (Experience),include_for_full_text,yes,
+asee-34187,Assessment of Cybersecurity Competition Teams as Experiential Education Exercises,exclude,yes,no_ce_or_hardware_oriented_relevance
+asee-29704,A Multiplayer Peer-to-Peer Cyber Attack and Defense Infrastructure,exclude,yes,no_ce_or_hardware_oriented_relevance
+seed-sigcse-2007,SEED: A Suite of Instructional Laboratories for Computer Security Education,exclude,yes,no_ce_or_hardware_oriented_relevance
+seed-asia-2010,Enhancing Security Education with Hands-on Laboratory Exercises,exclude,yes,no_ce_or_hardware_oriented_relevance
+labtainers-usenix-2017,Labtainers: A Docker-based Framework for Cybersecurity Labs,exclude,yes,no_ce_or_hardware_oriented_relevance
+nist-cyber-range-guide-2023,The Cyber Range: A Guide,framework_background,yes,framework_background
+frontiers-online-cyber-education-2024,How Universities Teach Cybersecurity Courses Online: A Systematic Literature Review,background_review,yes,not_primary_teaching_study
+springer-game-cyber-awareness-2026,A Systematic Scoping Review on Game-Based Cybersecurity Awareness Education,background_review,yes,not_primary_teaching_study
+mdpi-cyber-ranges-architecture-2024,Exploring the Architectural Composition of Cyber Ranges: A Systematic Review,background_review,yes,not_primary_teaching_study
+mdpi-cyber-range-taxonomies-2025,"A Systematic Review of Cyber Range Taxonomies: Trends, Gaps, and a Proposed Taxonomy",background_review,yes,not_primary_teaching_study
+mdpi-cyber-ranges-testbeds-2020,A Review of Cyber-Ranges and Test-Beds: Current and Future Trends,exclude,yes,no_education_content
+mdpi-hei-cyber-risks-2021,A Systematic Review of Cybersecurity Risks in Higher Education,background_review,yes,not_primary_teaching_study
+mdpi-cyber-lab-framework-2025,A Modular Framework for Cybersecurity Laboratory Design in Higher Education,exclude,yes,no_ce_or_hardware_oriented_relevance
+mdpi-cloud-labs-2025,Optimizing Cybersecurity Education: A Comparative Study of On-Premises and Cloud-Based Lab Environments Using AWS EC2,exclude,yes,no_ce_or_hardware_oriented_relevance
+sciencedirect-ctf-skills-2021,Cybersecurity Knowledge and Skills Taught in Capture the Flag Challenges,exclude,yes,no_ce_or_hardware_oriented_relevance
+sciencedirect-open-cyber-ranges-2025,A Comparative Analysis of Open-Source Cyber Ranges for Cyber-security Education,exclude,yes,no_ce_or_hardware_oriented_relevance
+springer-cyber-range-lessons-2025,Lessons Learned from Using Cyber Range to Teach Cybersecurity at Different Levels of Education,exclude,yes,no_ce_or_hardware_oriented_relevance
+toe-parekh-2018,Identifying Core Concepts of Cybersecurity: Results of Two Delphi Processes,background_other,yes,not_primary_teaching_study
+toe-abler-2006,Georgia Tech Information Security Center Hands-On Network Security Laboratory,exclude,yes,no_ce_or_hardware_oriented_relevance
+toe-saglam-2023,A Systematic Literature Review on Cyber Security Education for Children,background_review,yes,not_primary_teaching_study
+toe-rodriguez-2021,A Case for Teaching Computer Science Concepts in a Cybersecurity Context,exclude,yes,no_ce_or_hardware_oriented_relevance
+acm-remote-controlled-cyber-2024,Remote Controlled Cyber: Toward Engaging and Educating a Diverse Cybersecurity Workforce,include_for_full_text,yes,
+acm-seed-labs-2015,SEED Labs,exclude,yes,no_education_content
+acm-teaching-crypto-hardware-2019,Teaching the Next Generation of Cryptographic Hardware Design to the Next Generation of Engineers,include_for_full_text,yes,
+acm-teaching-crypto-hardware-2022,Hands-On Teaching of Hardware Security for Machine Learning,include_for_full_text,yes,
+cisse-hardware-hacking-2015,Hardware Hacking: An Approach to Trustable Computing Systems Security Education,include_for_full_text,yes,
+cisse-browser-vm-2022,Leveraging Browser-Based Virtual Machines to Teach Operating System Fundamentals,exclude,yes,no_ce_or_hardware_oriented_relevance
+cisse-virtualization-containers-2018,Applying Virtualization and Containerization Techniques in Cybersecurity Education,exclude,yes,no_ce_or_hardware_oriented_relevance
+ssrn-cyber-savvy-generation-2025,Building Cyber-savvy Generation: 15 Years of Research on Cybersecurity Education and Future Research Agendas,background_review,yes,not_primary_teaching_study
+ijacsa-school-awareness-2024,"Cybersecurity Awareness in Schools: A Systematic Review of Practices, Challenges, and Target Audiences",background_review,yes,not_primary_teaching_study
+ieee-access-k12-review-2024,A Systematic Review of K-12 Cybersecurity Education Around the World,background_review,yes,not_primary_teaching_study
+framework-ce2016,Computer Engineering Curricula 2016: Curriculum Guidelines for Undergraduate Degree Programs in Computer Engineering,framework_background,yes,framework_background
+framework-cs2023,Computer Science Curricula 2023: The Final Report,framework_background,yes,framework_background
+framework-cybok-1-1,Cyber Security Body of Knowledge Version 1.1,framework_background,yes,framework_background
+framework-nice-nistir-8355,NICE Framework Competency Areas: Preparing a Job-Ready Cybersecurity Workforce,framework_background,yes,framework_background
+framework-nice-components-2025,NICE Framework Components Current Version,framework_background,yes,framework_background
+arxiv-crosscutting-cybersecurity-2023,Cybersecurity as a Crosscutting Concept Across an Undergrad Computer Science Curriculum: An Experience Report,exclude,yes,no_ce_or_hardware_oriented_relevance
+arxiv-cards-cybersecurity-2023,Introducing and Interfacing with Cybersecurity: A Cards Approach,exclude,yes,no_ce_or_hardware_oriented_relevance
+lukowiak-2014,Cybersecurity Education Bridging the Gap Between Hardware and Software Domains,include_for_full_text,yes,
+sanchez-2020,An Integral Pedagogical Strategy for Teaching and Learning IoT Cybersecurity,include_for_full_text,yes,
+fernandez-carames-2020,Use Case Based Blended Teaching of IIoT Cybersecurity in the Industry 4.0 Era,include_for_full_text,yes,
+halak-2017,Course on secure hardware design of silicon chips,include_for_full_text,yes,
+giannakas-2023,Blending cybersecurity education with IoT devices,include_for_full_text,yes,
+framework-abet-cac-2026-2027,Criteria for Accrediting Computing Programs 2026-2027,framework_background,yes,framework_background
+framework-ssdf,Secure Software Development Framework,framework_background,yes,framework_background
+framework-systems-security,Developing Cyber-Resilient Systems,framework_background,yes,framework_background
+framework-ot-security,Guide to Operational Technology Security,framework_background,yes,framework_background
+oconnor-2024,PWN Lessons Made Easy with Docker,exclude,yes,no_education_content
+almansoori-2023,Towards Finding the Missing Pieces to Teach Secure Programming Skills to Students,exclude,yes,no_ce_or_hardware_oriented_relevance
+svabensky-2020,What Are Cybersecurity Education Papers About,background_review,yes,not_primary_teaching_study
+crabb-2024,A Critical Review of Cybersecurity Education in the United States,background_review,yes,not_primary_teaching_study
+konstantinou-2020,Cyber-Physical Systems Security Education Through Hands-on Lab Exercises,include_for_full_text,yes,
+gs-2018-industry-university-collaboration-iot-cyber,Industry-university collaboration on IoT cyber security education Academic course Resilience of Internet of Things and cyber-physical systems,include_for_full_text,yes,
+gs-2021-use-augmented-reality-enabled-prototyping,Use of augmented reality-enabled prototyping of cyber-physical systems for improving cyber-security education,include_for_full_text,yes,
+gs-2021-hacking-iot-home-new-opportunities,Hacking an IoT Home New opportunities for cyber security education combining remote learning with cyber-physical systems,exclude,yes,not_postsecondary
+wos-001204427600238,Collaboration program to disseminate cybersecurity in the ECE curriculum,include_for_full_text,yes,
+wos-001447128100077,Interactive Framework for Cybersecurity Education and Future Workforce Development,include_for_full_text,yes,
+wos-000345757100028,Innovative Engineering Outreach Using Intel® Security and Embedded Tools,include_for_full_text,yes,
+wos-000356489200091,Security Across the Curriculum and Beyond,background_other,yes,not_ce_specific_primary_teaching_evidence
+wos-000810169400003,Integration and Evaluation of Spiral Theory based Cybersecurity Modules into core Computer Science and Engineering Courses,include_for_full_text,yes,
+wos-000380252704037,"LARGE SCALE, REAL-TIME SYSTEMS SECURITY ANALYSIS IN HIGHER EDUCATION",background_other,yes,proposed_model_without_implemented_teaching_evidence
+wos-001308205500001,Assessing student readiness for mobile learning from a cybersecurity perspective,background_other,yes,awareness_study_not_implemented_teaching_intervention
+wos-000427244700015,Adding practical experience to computer security course,include_for_full_text,yes,
+wos-001460294700019,Preliminary Analysis of Empathy-Driven Design and Inclusive Cybersecurity Education: The Initial Phase of the uSucceed Project's Virtual Reality Curriculum for Neurodiverse Adults in STEM,background_other,yes,proposed_model_without_implemented_teaching_evidence
+wos-000839177100031,Work-in-Progress: HyFlex Hands-On Hardware Security Education During COVID-19,include_for_full_text,yes,
+wos-000821947700105,Evaluating Augmented Reality for Wireless Network Security Education,exclude,yes,no_ce_relevance
+wos-001447128100044,WIP: Integrating Cybersecurity Education: Implementation of an Undergraduate Course on Malicious Thermal Sensor Defense,include_for_full_text,yes,
+wos-000210171400014,Towards Changes in Information Security Education,background_other,yes,not_primary_teaching_study
+wos-000380405300209,Impact of Security Education on Password Change,exclude,yes,no_ce_relevance
+wos-000380397000216,Data Encryption Standard Visual Representation,include_for_full_text,yes,
+wos-001352198900006,Cyber Range and Cyber Defense Exercises: Gamification Meets University Students,include_for_full_text,yes,
+wos-001393554500001,Advanced Network and System Security Teaching,include_for_full_text,yes,
+wos-000340195400008,COALA-System for Visual Representation of Cryptography Algorithms,include_for_full_text,yes,
+wos-001204427600026,Expanding the cybersecurity pipeline through early exposure in undergraduate programs,background_other,yes,not_ce_specific_primary_teaching_evidence
+wos-001181240800124,Cyber Funfair: Creating Immersive & Educational Experiences for Teaching Cyber Physical Systems Security,exclude,yes,wrong_population
+wos-000454603400131,Effectiveness of Experiential Learning for Keeping Knowledge Retention in IoT Security Education,include_for_full_text,yes,
+wos-001502594900048,Poster Abstract: Understanding IoT Security Awareness Disparities Between CS and Non-CS Students,exclude,yes,no_ce_relevance
+wos-000435293600035,Competitive Learning Environment for Cyber-Physical System Security Experimentation,include_for_full_text,yes,
+wos-000482210300014,E-Learning Material Development Framework Supporting 360VR Images/Videos Based on Linked Data for IoT Security Education,background_other,yes,proposed_model_without_implemented_teaching_evidence
+wos-000860509400008,CIST: A Serious Game for Hardware Supply Chain,include_for_full_text,yes,
+wos-001440518400066,An Implementation of USB-Enabled Network Isolation for Remote IoT Security Exercises,include_for_full_text,yes,
+wos-001460049200017,Building a Low-Cost and State-of-the-Art IoT Security Hands-On Laboratory,include_for_full_text,yes,
+wos-000453042300043,E-learning Material Development Framework Supporting VR/AR Based on Linked Data for IoT Security Education,background_other,yes,proposed_model_without_implemented_teaching_evidence
+wos-000448704004034,LEARNING ANALYTICS FRAMEWORK FOR IOT SECURITY EDUCATION,background_other,yes,proposed_model_without_implemented_teaching_evidence
+wos-001767998100004,A Maturity Model for Password Security Education,exclude,yes,wrong_population
+wos-001460026000008,Comprehensive Open-Source SCA Course Modules for Hands-On IoT Security Education,include_for_full_text,yes,
+wos-000996154700150,Development of Course Modules in Python for Hardware Security Education,include_for_full_text,yes,
+wos-000429975308024,EDUCATIONAL MATERIAL DEVELOPMENT FRAMEWORK BASED ON LINKED DATA FOR IOT SECURITY,background_other,yes,proposed_model_without_implemented_teaching_evidence
+wos-000563175600046,Development of IoT Security Exercise Contents for Cyber Security Exercise System,include_for_full_text,yes,
+wos-001627132300002,Design and Educational Application of a Dual-MCU-Based Hardware Kit for IoT Security Practice,include_for_full_text,yes,
+wos-001191023500047,Engaged Student Learning with Gamified Labs: A New Approach for Hardware Security Education,include_for_full_text,yes,
+wos-000695696300013,Web-Based 3D and 360° VR Materials for IoT Security Education and Test Supporting Learning Analytics,background_other,yes,wrong_population_or_setting_unclear
+wos-001446544900009,A Gamified Learning Approach for IoT Security Education Using Capture-the-Flag Competitions: Architecture and Insights,include_for_full_text,yes,
+wos-001481122200216,Collaborative Cybersecurity Education for Advancing Precision Agriculture in Rural Settings,exclude,yes,wrong_population
+wos-000689064100044,IoT based Smart Home Security Education using a Hands-on Approach,include_for_full_text,yes,
+wos-001443080400171,An Evidence-Based Curriculum Initiative for Hardware Reverse Engineering Education,background_review,yes,not_primary_teaching_study
+wos-001118283700001,Exploring IoT Vulnerabilities in a Comprehensive Remote Cybersecurity Laboratory,include_for_full_text,yes,
+wos-000959848700001,Hybrid IoT Cyber Range,background_other,yes,not_primary_teaching_study
+wos-000575638600002,An Examination of Gain- and Loss-Framed Messaging on Smart Home Security Training Programs,exclude,yes,wrong_population
+wos-001602741900017,Creating a Botnet in a Virtual Environment: A Study Based on the Mirai Code,exclude,yes,no_education_content
+wos-001511112000028,"To Hack or Not to Hack? Connecting Cybersecurity, the IoT, and Smart Environments to K12 Learning Experiences",exclude,yes,wrong_population
+wos-000769070200005,Casting a Wide Net: An Internet of Things Testbed for Cybersecurity Education and Research,include_for_full_text,yes,
+wos-001670358000019,Premature Trust: How Student Overreliance on GenAI is Seeding Tomorrow's Security Gaps,exclude,yes,no_ce_relevance
+wos-001380650000001,The Future of IoT Security in Saudi Arabian Start-Ups: A Position Paper,exclude,yes,no_education_content
+wos-000452723400001,A Mobile App for Assisting Users to Make Informed Selections in Security Settings for Protecting Personal Health Data: Development and Feasibility Study,exclude,yes,wrong_population
+wos-000558063700017,IoT-Poly: An IoT Security Game Practice Tool for Learners Motivation and Skills Acquisition,include_for_full_text,yes,
+glsvlsi-abdulgadir-2022-sidechannel,Enhancing Information Security Courses With a Remotely Accessible Side-Channel Analysis Setup,include_for_full_text,yes,
+toe-frontera-rodriguez-2021,Network Attacks on Cyber-Physical Systems Project-Based Learning Activity,include_for_full_text,yes,

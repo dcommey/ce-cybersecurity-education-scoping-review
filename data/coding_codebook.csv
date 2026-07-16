@@ -1,0 +1,11 @@
+code,dimension,definition,allowed_values_or_rule,version,notes
+source_type,source,Document class,primary_study;framework;review;public_artifact,0.1,Frameworks are not primary studies
+ce_relevance,scope,Strength of CE connection,explicit_ce;explicit_ece;adjacent_transferable;none,0.1,Explain adjacent decisions
+ce_domain,topic,CE security domain,embedded;firmware;hardware_architecture;iot;cps;hw_sw_interface;secure_design;physical_side_channel;real_time_resource_constrained;other,0.1,Semicolon separate
+cyber_topic,topic,Security content,secure_programming;cryptography;vulnerability_analysis;threat_modeling;network_security;systems_security;ot_security;privacy;resilience;supply_chain;other,0.1,Semicolon separate
+competency_type,competency,Outcome type,knowledge;skill;disposition;task_performance,0.1,CC2020-informed
+pedagogy,instruction,Primary instructional approach,lecture;lab;project_capstone;problem_based;use_case;blended;simulation_range;ctf_game;other,0.1,Semicolon separate
+assessment,assessment,Reported assessment form,none_reported;artifact;exam_quiz;performance;rubric;survey_reported;other,0.1,Do not collect underlying participant data
+evidence_type,evidence,Strength/genre of evidence,framework_standard;curriculum_mapping;course_description;instructional_design;implementation_case;comparative_evaluation;review;abstract_only,0.1,Not a quality score
+access_status,verification,Availability state,full_text_public;full_text_gated;abstract_only;metadata_only;unavailable,0.1,Record verification basis
+decision,screening,Human screening state,pending;include;exclude;background_framework;awaiting_full_text,0.1,Only humans finalize

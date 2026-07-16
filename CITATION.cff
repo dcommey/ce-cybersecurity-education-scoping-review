@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these review data or protocol materials, please cite this repository and the associated article."
+title: "Cybersecurity Education for Computer Engineering: Data and Protocol"
+type: dataset
+authors:
+  - family-names: Commey
+    given-names: Daniel
+repository-code: "https://github.com/dcommey/ce-cybersecurity-education-scoping-review"
+date-released: 2026-07-16

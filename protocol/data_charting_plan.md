@@ -1,0 +1,3 @@
+# Data Charting Plan
+
+Use `data_extraction_form.csv` for full-text charting. Extract bibliographic data, context, CE-security topic, learning outcomes/competencies, pedagogy, activity/lab/project, assessment method, reported evidence, framework links, limitations, and page/section locator. Pilot the form on 3–5 heterogeneous studies; revise the codebook with version/date before full extraction. Under the 2026-07-16 protocol deviation, one reviewer performs extraction with machine assistance and repeated schema/locator checks; there is no independent extraction verification, which must be reported as a limitation.
