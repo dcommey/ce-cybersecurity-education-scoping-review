@@ -6,3 +6,20 @@ dup-004,wos-001447128100077,wos-001447128100077-wos-b-query-copy,wos_ut_cross_qu
 dup-005,lukowiak-2014,wos-000359569100002,doi,2026-07-16,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
 dup-006,wos-000839177100031,wos-000839177100031-wos-b-query-copy,wos_ut_cross_query,2026-07-16,Reviewer 1 machine-assisted,Same WoS UT retrieved by final WoS-A and WoS-B; counted once after cross-query deduplication.
 dup-007,konstantinou-2020,wos-000594627600008,doi,2026-07-16,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-008,arxiv-walendy-2024,wos-001443080400171,exact_normalized_title,2026-07-16,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-009,wos-001204427600238,ieee-9962613,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-010,wos-000356489200091,ieee-6462297,exact_normalized_title,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-011,wos-001447128100077,ieee-10892909,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-012,wos-001447128100077,ieee-10892909-cross-query-copy,publisher_doi_cross_query,2026-07-16,Reviewer 1 machine-assisted,Same publisher DOI retrieved by both final database queries; counted once after cross-query deduplication.
+dup-013,wos-000345757100028,ieee-6877411,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-014,wos-001204427600026,ieee-9962399,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-015,wos-000380405300209,ieee-7160484,exact_normalized_title,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-016,wos-001440518400066,ieee-00074,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-017,wos-001191023500047,ieee-10398235,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-018,wos-000996154700150,ieee-10115166,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-019,wos-000563175600046,ieee-9142678,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-020,wos-000689064100044,ieee-9454085,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-021,wos-000435293600035,ieee-00042,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-022,wos-000810169400003,acm-3366798,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-023,wos-001502594900048,acm-3724023,doi,2026-07-10,Reviewer 1 machine-assisted,Exact source-level duplicate merged into canonical record.
+dup-024,ieee-1408685,compendex-2005299213768,manual_title_variant_author_year_and_abstract,2026-07-18,Reviewer 1 machine-assisted,"Compendex omits 'of' from the title and supplies no DOI; authors, year, and abstract match the existing IEEE record."

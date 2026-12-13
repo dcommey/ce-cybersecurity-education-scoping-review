@@ -29,7 +29,7 @@ Use Advanced Search with **two separate rows**. Put the education phrase block i
 
 ## ACM Digital Library
 
-Use the same two plain Boolean expressions as IEEE-A and IEEE-B in the ACM Digital Library search. The public Basic Edition searches the **ACM Full-Text Collection**, and ACM article full text can be read without a subscription. However, Advanced Search, search-within, binder, and complete bulk-export functions may remain Premium features. Record Basic Edition result counts as full-text-search counts, not title/abstract index counts. If a complete reproducible export is unavailable, do not reconstruct the full result set manually.
+Use Premium Advanced Search in the **ACM Full-Text Collection**. Enter the same two Boolean expressions as IEEE-A and IEEE-B, select **Abstract** as the search-within field, use no date limit, and export **All Results** as BibTeX. The executed searches returned three records each. Preserve the exports separately and deduplicate by DOI before screening. The earlier Basic Edition full-text counts were calibration runs and are not review identification counts.
 
 ## Scopus
 

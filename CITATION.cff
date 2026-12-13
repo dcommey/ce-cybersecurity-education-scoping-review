@@ -5,5 +5,10 @@ type: dataset
 authors:
   - family-names: Commey
     given-names: Daniel
+    orcid: "https://orcid.org/0000-0001-5759-918X"
+    affiliation: "Department of Computer Engineering and Computer Science, California State University, Long Beach"
+  - family-names: Wei
+    given-names: Wei
+    affiliation: "Department of Computer Engineering and Computer Science, California State University, Long Beach"
 repository-code: "https://github.com/dcommey/ce-cybersecurity-education-scoping-review"
-date-released: 2026-07-16
+date-released: 2026-12-13

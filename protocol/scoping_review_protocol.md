@@ -22,7 +22,7 @@ Eligibility criteria, controlled exclusions, selection process, and charting fie
 
 ## Synthesis and limitations
 
-The planned outputs are a CE-topic map, competency map, instructional-practice matrix, framework-alignment matrix, evidence-characterization table, and PRISMA-style flow. The current flow is explicitly interim because the legacy corpus lacks query-level provenance and subscription databases were not available. Limitations cover database access, language, indexing, publication bias, variable reporting, and the distinction between CE-specific and adjacent evidence.
+The planned outputs are a CE-topic map, competency map, instructional-practice matrix, framework-alignment matrix, evidence-characterization table, and PRISMA-style flow. The final operational flow reconciles retained Web of Science, IEEE Xplore, ACM Digital Library, ERIC, Compendex, and nonzero ScienceDirect exports with the pre-protocol inventory and supplementary discovery. It remains a reconciliation flow rather than a claim of exhaustive conventional database capture because the legacy inventory lacks full query-level provenance, Scopus was unavailable, and the final strings favored precision. Limitations cover database access, language, indexing, publication bias, variable reporting, and the distinction between CE-specific and adjacent evidence.
 
 ## Locked operational rules
 

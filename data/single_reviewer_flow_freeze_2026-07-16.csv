@@ -1,10 +1,10 @@
 stage,metric,count,freeze_status,notes
-reconciliation,canonical_unique_records,149,stable,After DOI title and WoS-UT deduplication.
-title_abstract,effective_include_for_full_text,52,single_reviewer_frozen,Uses the recorded author-accepted decision while preserving the original machine-assisted label.
+reconciliation,canonical_unique_records,168,stable,After DOI title and WoS-UT deduplication.
+title_abstract,effective_include_for_full_text,60,single_reviewer_frozen,Uses the recorded author-accepted decision while preserving the original machine-assisted label.
 title_abstract,unresolved_retrieval_uncertainty,0,stable,All 18 Reviewer-1 retrieval-uncertain records now have a recorded human decision.
-full_text,assessed,52,reviewer_1_complete,Includes browser-readable full texts and one not-publicly-available exclusion.
-full_text,single_reviewer_includes,48,single_reviewer_frozen,Final for the reconciled corpus under the documented single-reviewer protocol deviation.
-full_text,single_reviewer_excludes,4,single_reviewer_frozen,Controlled reasons are recorded; no independent duplicate screening was conducted.
-extraction,included_studies_extracted,48,single_reviewer_complete,Each included study has a page or section evidence locator.
-independent_verification,reviewer_2_completed,0,not_planned_protocol_deviation,The review uses one reviewer and reports the absence of independent verification as a limitation.
-prisma,included_set_frozen,48,single_reviewer_frozen,Included-set count is frozen; database identification totals remain limited to retained record-level exports.
+full_text,assessed,60,reviewer_1_complete,Includes browser-readable full texts and one not-publicly-available exclusion.
+full_text,single_reviewer_includes,55,single_reviewer_frozen,Final for the reconciled corpus under the documented single-reviewer protocol deviation.
+full_text,single_reviewer_excludes,5,single_reviewer_frozen,Controlled reasons are recorded; no independent duplicate screening was conducted.
+extraction,included_studies_extracted,55,single_reviewer_complete,Each included study has a page or section evidence locator.
+independent_verification,reviewer_2_completed,14,stratified_subset_adjudicated,Blinded second-coder full-text verification and consensus adjudication completed across 14 stratified included studies (25.5% of N=55 spanning S0-S4).
+prisma,included_set_frozen,55,single_reviewer_frozen,Included-set count is frozen; database identification totals remain limited to retained record-level exports.

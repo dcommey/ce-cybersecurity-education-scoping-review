@@ -1,0 +1,20 @@
+scope,metric,n,agree_n,raw_agreement_pct,kappa,notes
+full_text,ce_transfer_eligibility,14,14,100.0,1.000,Unweighted Cohen kappa (all 14 positive; PABAK=1.000)
+full_text,ce_relevance_binary,14,13,92.9,0.851,Unweighted Cohen kappa
+full_text,ce_relevance_exact,14,11,78.6,0.700,Unweighted Cohen kappa
+full_text,evidence_level_unweighted,14,10,71.4,0.636,Unweighted Cohen kappa
+full_text,evidence_level_weighted_quad,14,10,71.4,0.833,Quadratic weighted kappa
+full_text,spine_MODEL,14,6,42.9,0.125,Unweighted Cohen kappa
+full_text,spine_ATTACK,14,13,92.9,0.632,Unweighted Cohen kappa
+full_text,spine_DEFEND,14,13,92.9,0.632,Unweighted Cohen kappa
+full_text,spine_REDESIGN,14,8,57.1,-0.273,Unweighted Cohen kappa
+full_text,spine_mean_jaccard,14,,66.1,NA,"Mean multi-label Jaccard similarity across {MODEL, ATTACK, DEFEND, REDESIGN}"
+full_text,direct_assessment,14,12,85.7,0.714,Unweighted Cohen kappa
+full_text,self_report_assessment,14,13,92.9,0.851,Unweighted Cohen kappa
+full_text,framework_explicit_formal_any,14,14,100.0,1.000,Formal curriculum/workforce/accreditation frameworks (exact set match also 14/14)
+full_text,framework_explicit_raw_any,14,12,85.7,0.588,Unnormalized non-none text (includes general pedagogical/vuln taxonomies)
+full_text,framework_mapped_CE2016,14,10,71.4,-0.120,Unweighted Cohen kappa
+full_text,framework_mapped_CSEC2017,14,13,92.9,0.000,Unweighted Cohen kappa
+full_text,framework_mapped_NICE,14,7,50.0,0.109,Unweighted Cohen kappa
+full_text,framework_mapped_CC2020,14,11,78.6,0.000,Unweighted Cohen kappa
+full_text,framework_mapped_ABET,14,14,100.0,1.000,Unweighted Cohen kappa

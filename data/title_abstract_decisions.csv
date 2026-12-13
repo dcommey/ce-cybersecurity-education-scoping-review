@@ -135,7 +135,6 @@ wos-000695696300013,Web-Based 3D and 360° VR Materials for IoT Security Educati
 wos-001446544900009,A Gamified Learning Approach for IoT Security Education Using Capture-the-Flag Competitions: Architecture and Insights,include_for_full_text,yes,
 wos-001481122200216,Collaborative Cybersecurity Education for Advancing Precision Agriculture in Rural Settings,exclude,yes,wrong_population
 wos-000689064100044,IoT based Smart Home Security Education using a Hands-on Approach,include_for_full_text,yes,
-wos-001443080400171,An Evidence-Based Curriculum Initiative for Hardware Reverse Engineering Education,background_review,yes,not_primary_teaching_study
 wos-001118283700001,Exploring IoT Vulnerabilities in a Comprehensive Remote Cybersecurity Laboratory,include_for_full_text,yes,
 wos-000959848700001,Hybrid IoT Cyber Range,background_other,yes,not_primary_teaching_study
 wos-000575638600002,An Examination of Gain- and Loss-Framed Messaging on Smart Home Security Training Programs,exclude,yes,wrong_population
@@ -146,5 +145,25 @@ wos-001670358000019,Premature Trust: How Student Overreliance on GenAI is Seedin
 wos-001380650000001,The Future of IoT Security in Saudi Arabian Start-Ups: A Position Paper,exclude,yes,no_education_content
 wos-000452723400001,A Mobile App for Assisting Users to Make Informed Selections in Security Settings for Protecting Personal Health Data: Development and Feasibility Study,exclude,yes,wrong_population
 wos-000558063700017,IoT-Poly: An IoT Security Game Practice Tool for Learners Motivation and Skills Acquisition,include_for_full_text,yes,
+ieee-10343280,"Cybersecurity in ECE Curriculum, an Expanded Collaboration Program to Disseminate Real Security Experiences in Cyber-Physical Systems",include_for_full_text,yes,
+ieee-1612219,Work in progress - Cybersecurity curriculum development initiated by public interests,exclude,yes,no_ce_relevance
+ieee-1408685,Work in progress - computer security faculty of development workshop,exclude,yes,wrong_population
+ieee-00047,ThermalQuest: Gamifying Thermal Side-Channel Attack Education with Interactive Pipeline and Memory Visualization,include_for_full_text,yes,
+acm-3162251,Development and Analysis of a Spiral Theory-based Cybersecurity Curriculum: (Abstract Only),exclude,yes,duplicate
+acm-1059532,Where is intellectual property in information security education?,exclude,yes,no_ce_relevance
+acm-3815283,Microelectronics Systems Education - CHASE: A Cloud-Native Platform for Hardware Security,include_for_full_text,yes,
+acm-3630820,Cyber Funfair: Creating Immersive and Educational Experiences for Teaching Cyber Physical Systems Security,exclude,yes,wrong_population
 glsvlsi-abdulgadir-2022-sidechannel,Enhancing Information Security Courses With a Remotely Accessible Side-Channel Analysis Setup,include_for_full_text,yes,
 toe-frontera-rodriguez-2021,Network Attacks on Cyber-Physical Systems Project-Based Learning Activity,include_for_full_text,yes,
+licensed-20260718-01,Enhancing Cyber Security Education for Engineering Adult Learners Through Virtual Labs,include_for_full_text,yes,
+licensed-20260718-02,Blockchain Integration for Practical Cybersecurity Education With Scalable Cyber Infrastructure,exclude,yes,no_ce_or_hardware_oriented_relevance
+licensed-20260718-03,Secured Communication in the Physical Layer: An Interactive Module for Enhancing Cybersecurity Education in Next-Generation Wireless Communications,include_for_full_text,yes,
+licensed-20260718-04,Employing model-eliciting activities in cybersecurity education,include_for_full_text,yes,
+licensed-20260718-05,Developing Blockchain Learning Lab Experiments for Enhancing Cybersecurity Knowledge and Hands-On Skills in the Cloud,exclude,yes,no_ce_or_hardware_oriented_relevance
+licensed-20260718-06,Development of a Cybersecurity Professional Identity,exclude,yes,no_ce_or_hardware_oriented_relevance
+licensed-20260718-07,Information assurance faculty development workshop,exclude,yes,wrong_population
+licensed-20260718-08,Quantum Computing and Cybersecurity Education: A Novel Curriculum for Enhancing Graduate STEM Learning,include_for_full_text,yes,
+licensed-20260718-09,Measuring Pedagogical Gaps in Cybersecurity Education: An LLM-Based Semantic Similarity Analysis with CyBOK,exclude,yes,not_primary_teaching_study
+licensed-20260718-10,Learning Optics and Electrodynamics as part of the Bachelor of Information Technology Security curriculum,exclude,yes,no_ce_or_hardware_oriented_relevance
+licensed-20260718-11,Integrating Cyber Physical System Security Concepts in Computer System Security Curriculum,include_for_full_text,yes,
+licensed-20260718-12,Research on the Deployment of Doctor Qualification Examination System Based on DELL Hard Disk Protection Suite,exclude,yes,no_education_content

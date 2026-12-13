@@ -26,11 +26,11 @@ def main() -> int:
     extraction = read("data_extraction_form.csv")
 
     expected = {
-        "public corpus": (len(corpus), 149),
-        "title/abstract decisions": (len(title), 149),
-        "included studies": (len(included), 48),
-        "full-text exclusions": (len(excluded), 4),
-        "extraction rows": (len(extraction), 48),
+        "public corpus": (len(corpus), 168),
+        "title/abstract decisions": (len(title), 168),
+        "included studies": (len(included), 55),
+        "full-text exclusions": (len(excluded), 5),
+        "extraction rows": (len(extraction), 55),
     }
     for label, (observed, target) in expected.items():
         if observed != target:
@@ -56,7 +56,7 @@ def main() -> int:
             print(f"- {error}")
         return 1
 
-    print("Public-release validation passed: 149 records; 52 full texts assessed; 48 included; 4 excluded.")
+    print("Public-release validation passed: 168 records; 60 full texts assessed; 55 included; 5 excluded.")
     return 0
 
 
