@@ -23,7 +23,7 @@ One reviewer screened title/abstract records and full-text exclusions using disc
 - `data/coder2_agreement_summary.csv`: Pre-adjudication agreement rates, Cohen's kappa, quadratic weighted kappa, and Jaccard similarity across 14 studies.
 - `data/coder2_adjudication_worksheet.csv`: Consensus codes and rationales for all 43 pre-adjudication discrepancies.
 - `data/synthesis_*.csv`: Derived competency, pedagogy, assessment, evidence-strength, framework-alignment, framework-split, and spine-coverage tables.
-- `data/explicit_ce_sensitivity_table.csv`: Sensitivity comparison across all studies (55), explicit CE/ECE studies (36), and transfer studies (19).
+- `data/explicit_ce_sensitivity_table.csv`: Sensitivity comparison across all studies (55), explicit CE/ECE studies (35), and transfer studies (20).
 - `data/search_log.csv` and `data/database_completion_status.csv`: Executed search strings, dates, hit counts, and platform export coverage.
 - `data/learning_spine_traceability_2026-07-16.csv`: Representative page-located examples for the four learning-spine stages.
 - `data/csec2017_knowledge_unit_visibility_2026-07-16.csv`: Post hoc CSEC2017 knowledge-unit visibility map.

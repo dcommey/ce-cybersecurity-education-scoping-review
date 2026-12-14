@@ -1,5 +1,5 @@
 scope,metric,n,agree_n,raw_agreement_pct,kappa,notes
-full_text,ce_transfer_eligibility,14,14,100.0,1.000,Unweighted Cohen kappa (all 14 positive; PABAK=1.000)
+full_text,ce_transfer_eligibility,14,14,100.0,NA,Cohen kappa undefined at 100% positive prevalence (all 14 positive; PABAK=1.000)
 full_text,ce_relevance_binary,14,13,92.9,0.851,Unweighted Cohen kappa
 full_text,ce_relevance_exact,14,11,78.6,0.700,Unweighted Cohen kappa
 full_text,evidence_level_unweighted,14,10,71.4,0.636,Unweighted Cohen kappa

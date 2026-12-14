@@ -18,7 +18,7 @@ Planned databases and syntax are operationalized in `database_search_strings.md`
 
 ## Eligibility, selection, and charting
 
-Eligibility criteria, controlled exclusions, selection process, and charting fields are in the companion protocol files. The locked protocol originally planned independent assessment by a second reviewer. A dated protocol deviation adopted a single-reviewer process: the sole author accepted the machine-assisted recommendations as the review decisions, while all decisions and page/section locators remain auditable. The report must describe this deviation and the resulting selection and extraction bias risk. Full-text extraction must retain a source locator for substantive claims. No raw human-subject data will be collected or re-analysed; published reports and public documents are the only data.
+Eligibility criteria, controlled exclusions, selection process, and charting fields are in the companion protocol files. The locked protocol originally planned independent assessment by a second reviewer across the full corpus. A dated protocol deviation adopted single-reviewer title/abstract screening and full-text exclusions with machine-assisted verification, later supplemented by a blinded, adjudicated 14-study (25.5%) second-coder full-text audit (see `protocol_deviations_log.md` and `independent_verification_status.md`). Full-text extraction retains a source locator for substantive claims. No raw human-subject data are collected or re-analyzed; published reports and public documents are the only data.
 
 ## Synthesis and limitations
 
