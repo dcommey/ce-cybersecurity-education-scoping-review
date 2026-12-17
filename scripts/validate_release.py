@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the public scoping-review release and its frozen counts."""
+"""Validate the public scoping-review release and its record counts."""
 
 from __future__ import annotations
 
@@ -50,13 +50,20 @@ def main() -> int:
         if overlap:
             errors.append(f"{path.name} contains non-public columns: {sorted(overlap)}")
 
+    not_retrieved = sum(1 for row in excluded if row.get("exclusion_reason") == "not_publicly_available")
+    assessed_excluded = len(excluded) - not_retrieved
+    if not_retrieved != 1 or assessed_excluded != 4:
+        errors.append(
+            f"full-text not-included split: observed {not_retrieved} not retrieved / {assessed_excluded} excluded, expected 1 / 4"
+        )
+
     if errors:
         print("Public-release validation failed:")
         for error in errors:
             print(f"- {error}")
         return 1
 
-    print("Public-release validation passed: 168 records; 60 full texts assessed; 55 included; 5 excluded.")
+    print("Public-release validation passed: 168 records; 60 full texts sought (1 not retrieved, 59 assessed, 4 excluded); 55 included.")
     return 0
 
 
